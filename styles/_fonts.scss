@@ -1,0 +1,32 @@
+/* REGULAR */
+@font-face {
+    font-family: MoreThan;
+    src: url(/fonts/MoreThan.eot) format('embedded-opentype'), url(/fonts/MoreThan.woff2) format('woff2'),
+        url(/fonts/MoreThan.woff) format('woff'), url(/fonts/MoreThan.otf) format('opentype'),
+        url(/fonts/MoreThan.ttf) format('truetype'), url(/fonts/MoreThan.svg) format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* LIGHT */
+@font-face {
+    font-family: MoreThan;
+    src: url(/fonts/MoreThan-light.eot) format('embedded-opentype'), url(/fonts/MoreThan-light.woff2) format('woff2'),
+        url(/fonts/MoreThan-light.woff) format('woff'), url(/fonts/MoreThan-light.otf) format('opentype'),
+        url(/fonts/MoreThan-light.ttf) format('truetype'), url(/fonts/MoreThan-light.svg) format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* BOLD */
+@font-face {
+    font-family: MoreThan;
+    src: url(/fonts/MoreThan-bold.eot) format('embedded-opentype'), url(/fonts/MoreThan-bold.woff2) format('woff2'),
+        url(/fonts/MoreThan-bold.woff) format('woff'), url(/fonts/MoreThan-bold.otf) format('opentype'),
+        url(/fonts/MoreThan-bold.ttf) format('truetype'), url(/fonts/MoreThan-bold.svg) format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}

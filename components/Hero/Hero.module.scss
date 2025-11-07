@@ -1,0 +1,58 @@
+@use '../../styles/variables';
+
+.mt-hero{
+    background-color:variables.$secondary-green;
+    color:variables.$white;
+    display: flex;
+    height: 496px;
+}
+
+.mt-hero-left,
+.mt-hero-right{
+    flex:0 0 50%;
+    width:50%;
+}
+
+.mt-hero-left{
+    position:relative;
+    > img{
+        width:100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.hero-img-mask{
+    position: absolute;
+    right:0;
+    top:0;
+    bottom:0;
+    overflow:hidden;
+    width: 320px;
+    .img-mask-shape{
+            background-color: transparent;
+            outline: variables.$secondary-green solid 10000px;
+            transform: rotate(45deg) skew(5deg, 5deg);
+            height: 490px;
+            width: 490px;
+            transform-origin: center center;
+            position: absolute;
+            right: 70px;
+            border-radius: 12px;
+    }
+}
+
+.mt-hero-right{
+    display:flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.mt-hero-content{
+    padding:0 16px;
+    max-width: 544px;
+    h1{
+        font-size:65px;
+        line-height: 1;
+        font-weight: 300;
+    }
+}

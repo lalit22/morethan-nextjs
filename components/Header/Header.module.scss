@@ -1,0 +1,53 @@
+@use '../../styles/variables';
+
+.mt-header{
+    background-color: variables.$primary-green;
+    border-bottom: 4px solid variables.$beige;
+    color:variables.$white;
+}
+
+.mt-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.primary-nav, .secondary-nav{
+    ul {
+        margin:0;
+        display: flex;
+        > li{
+            list-style:none;
+            display: block;
+            transition: all 0.3s ease-in-out;
+            > a {
+                color:variables.$white;
+                text-decoration: none;
+                padding:24px 20px;
+                display: block;
+                transition: all 0.3s ease-out;
+                position: relative;
+                &::after{
+                    content:"";
+                    display: block;
+                    position: absolute;
+                    border-bottom: 4px solid variables.$hover-border;
+                    transform: scaleX(0);
+                    transition: transform .3s ease-out 0s;
+                    width: 100%;
+                    left:0;
+                    top:100%;
+                }
+            }
+
+            &:hover{
+                background-color: variables.$primary-green-dark;
+                > a{
+                    &::after{
+                        transform: scaleX(1);
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,60 @@
+@use '../../../styles/variables';
+
+.footer-wrapper{
+    padding:3rem 0;
+    border-top:1px solid variables.$footer-border;
+}
+
+.footer-container{
+    display: flex;
+    gap: 2rem;
+    .footer-col{
+        border-right:1px solid variables.$footer-border;
+        flex: 0 0 16%;
+        &:last-child{
+            border-right: none;
+        }
+        &.wide{
+            flex-basis: 2;
+            flex:1 1 42%;
+        }
+    }
+}
+
+.footer-links{
+    padding:0;
+    margin:0;
+    display:flex;
+    flex-flow:wrap;
+    > li{
+        list-style:none;
+        margin-bottom:1rem;
+        flex:1 1 50%;
+        a {
+            color:variables.$footer-link;
+            text-decoration: none;
+            font-weight: 100;
+        }
+    }
+}
+
+.social-links{
+    padding:0;
+    margin:0;
+    > li{
+        list-style:none;
+        margin-bottom:1rem;
+        a{
+            text-decoration: none;
+            color:variables.$text-secondary;
+            display: flex;
+            gap:8px;
+            align-items: center;
+            font-weight: 100;
+            > svg{
+                height: 1.5rem;
+                width: 1.5rem;
+            }
+        }
+    }
+}

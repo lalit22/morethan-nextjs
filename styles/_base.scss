@@ -1,0 +1,100 @@
+@use 'variables';
+
+*{
+    box-sizing: border-box;
+}
+body{
+    padding:0;
+    margin: 0;
+    font-family: 'MoreThan';
+    line-height: 1.5;
+    font-weight: 100;
+    font-size:1rem;
+}
+
+p{
+    margin:0;
+    & + p{
+        margin-top:1rem;
+    }
+}
+
+
+button{
+    font-family: 'MoreThan',sans-serif;
+}
+
+.container {
+    max-width:variables.$container-desktop;
+    margin:0 auto;
+    padding:0 variables.$container-padding-desktop-x;
+    &.narrow{
+        max-width:variables.$container-narrow-desktop;
+    }
+}
+
+.text-center{
+    text-align: center;
+}
+.text-left{
+    text-align: left;
+}
+
+.pt-med{
+    padding-top:52px;
+}
+.pb-med{
+    padding-bottom:52px;
+}
+.pt-sml{
+    padding-top:32px;
+}
+.pb-sml{
+    padding-bottom:32px;
+}
+.mt-med{
+    margin-top:52px;
+}
+.mb-med{
+    margin-bottom:52px;
+}
+.mt-sml{
+    margin-top:32px;
+}
+.mb-sml{
+    margin-bottom:32px;
+}
+.mb-none{
+    margin-bottom: 0;
+}
+.mt-none{
+    margin-top: 0;
+}
+
+.px-med{
+    padding-top:52px;
+    padding-bottom:52px;
+}
+
+h2{
+    font-size: 2.5rem;
+    line-height: 2.75rem;
+    color:variables.$text-secondary;
+    font-weight: 100;
+    margin:0;
+}
+
+h3{
+    font-size:1.5rem;
+    line-height: 2rem;
+    font-weight: 400;
+    margin:0 0 1rem 0;
+}
+
+a{
+    color:variables.$text-primary;
+}
+
+strong{
+    font-weight: 700;
+}

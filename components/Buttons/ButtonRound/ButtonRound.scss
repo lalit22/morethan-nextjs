@@ -1,0 +1,69 @@
+@use '../../../styles/variables';
+
+.round-btn{
+    padding:1.25rem 1.875rem;
+    border-radius: 16px;
+    font-size:1rem;
+    line-height: 1.5rem;
+    color:variables.$text-secondary;
+    text-decoration: none;
+    border:1px solid variables.$btn-border;
+    background:variables.$white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    cursor: pointer;
+    &.half-rounded{
+        border-radius: 1.875rem;
+    }
+    &.full-rounded{
+        border-radius: 10rem;
+    }
+    &.single-item{
+        min-width: 16.25rem;
+    }
+    &:hover{
+        border-color:variables.$btn-border-hover;
+    }
+    &.active{
+        background:#f2af00;
+        border-color:#d17a00;
+    }
+    &.green{
+        border-color: variables.$secondary-green;
+        color:variables.$secondary-green;
+        background:transparent;
+        &:hover{
+            background:variables.$secondary-green;
+            color:variables.$white;
+            .icon{
+                svg{
+                    fill:variables.$white;
+                }
+            }
+        }
+        &.solid{
+            background:variables.$secondary-green;
+            color:variables.$white;
+            .icon{
+                svg{
+                    fill:variables.$white;
+                }
+            }
+            &:hover{
+                background:variables.$primary-green;
+                color:variables.$white;
+            }
+        }
+    }
+
+    .button-text{
+        flex:1 1 auto;
+    }
+    .icon{
+        svg{
+            display: block;
+        }
+    }
+}

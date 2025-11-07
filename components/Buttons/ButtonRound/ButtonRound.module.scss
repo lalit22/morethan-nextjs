@@ -1,0 +1,27 @@
+@use '../../../styles/variables';
+
+.round-btn{
+    padding:1.25rem 1.875rem;
+    border-radius: 16px;
+    color:variables.$text-secondary;
+    text-decoration: none;
+    border:1px solid variables.$btn-border;
+    background:variables.$white;
+    cursor: pointer;
+    &:hover{
+        border-color:variables.$btn-border-hover;
+    }
+    &.active{
+        background:#f2af00;
+        border-color:#d17a00;
+    }
+    &.green{
+        border-color: variables.$secondary-green;
+        color:variables.$secondary-green;
+        background:transparent;
+        &:hover{
+            background:variables.$secondary-green;
+            color:variables.$white;
+        }
+    }
+}

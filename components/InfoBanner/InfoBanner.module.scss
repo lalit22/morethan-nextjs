@@ -1,0 +1,34 @@
+@use '../../styles/variables';
+
+.info-banner{
+    background:variables.$grey;
+    padding:2rem;
+    font-weight: 100;
+    font-size:1.125rem;
+    line-height: 1.75rem;
+    box-shadow:rgba(0, 0, 0, 0.14) 0px 4px 5px 0px,rgba(0, 0, 0, 0.12) 0px 1px 10px 0px,rgba(0, 0, 0, 0.2) 0px 2px 4px -1px;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    .header{
+        display: flex;
+        gap:16px;
+        .icon{
+            flex:0 0 32px;
+        }
+        h3{
+            color:variables.$text-secondary;
+            font-size: 1.5rem;
+            line-height: 2rem;
+            font-weight: 400;
+            margin:0;
+        }
+    }
+    .content{
+        p{
+            margin:0;
+            & + p{
+                margin-top:1.5rem;
+            }
+        }
+    }
+}

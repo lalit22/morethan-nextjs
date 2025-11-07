@@ -1,0 +1,64 @@
+@use '../../../styles/variables';
+
+.footer-breadcrumb{
+    border-top: 1px solid variables.$footer-border;
+    padding:15px 0;
+    margin-top:4rem;
+}
+
+.footer-breadcrumb-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.breadcrumb-left{
+    ul{
+        padding:0;
+        margin:0;
+        display: flex;
+        align-items: center;
+        > li{
+            list-style: none;
+            display: flex;
+            align-items: center;
+            padding:8px 0;
+            > span{
+                display: block;
+                svg {
+                    display: block;
+                }
+            }
+            > a {
+                color:variables.$secondary-green;
+                text-decoration: none;
+            }
+            > p{
+                color:variables.$footer-link;
+            }
+            &.footer-logo{
+                margin-right: 16px;
+            }
+            &:not(.footer-logo){
+                > a, p{
+                    display: block;
+                    margin:0 16px;
+                    font-weight: 100;
+                }
+            }
+        }
+    }
+}
+
+
+.back-to-top{
+    border:none;
+    outline: none;
+    background:transparent;
+    font-weight: 400;
+    color:variables.$secondary-green;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 1rem;
+}

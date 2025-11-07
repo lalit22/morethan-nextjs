@@ -1,0 +1,13 @@
+@use '../../styles/variables';
+
+.tabs{
+    display: flex;
+    flex-wrap: wrap;
+    gap:30px;
+    justify-content: center;
+    .buttons{
+        flex:0 0 calc(40% - 30px);
+        font-size:1rem;
+        font-weight: 100;
+    }
+}
